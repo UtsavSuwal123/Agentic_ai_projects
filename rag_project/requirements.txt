@@ -1,0 +1,4 @@
+dataenv
+pinecone
+google-genai
+pymupdf

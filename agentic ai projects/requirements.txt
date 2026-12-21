@@ -1,0 +1,7 @@
+datenv
+pinecone
+google-genai
+pymupdf
+groq
+
+
