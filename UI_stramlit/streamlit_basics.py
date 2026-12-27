@@ -65,5 +65,5 @@ st.sidebar.header("This is a header of sidebar")
 
 from PIL import Image
 
-img = Image.open(r"C:\Users\user\Downloads\your_image.png")
+img = Image.open(r"C:/Users/user/Downloads/your_image.png")
 st.image(img, width=300)
